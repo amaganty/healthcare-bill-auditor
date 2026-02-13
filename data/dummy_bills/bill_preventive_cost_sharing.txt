@@ -1,0 +1,14 @@
+02/03/2026  99396  Annual preventive wellness exam               $260.00
+02/03/2026  Preventive screening copay                            $45.00
+02/03/2026  Preventive screening copay                            $45.00
+02/03/2026  Patient responsibility preventive                     $30.00
+02/03/2026  80061  Lipid panel screening                          $88.00
+02/03/2026  83036  Hemoglobin A1C screening                       $66.00
+02/03/2026  85025  Complete blood count                           $72.00
+02/03/2026  81001  Urinalysis automated                           $34.00
+02/03/2026  36415  Routine venipuncture                           $32.00
+02/03/2026  Room charge ambulatory exam room                     $155.00
+02/03/2026  Supplies                                               $29.00
+02/03/2026  Supplies                                               $29.00
+02/03/2026  Preventive immunization administration                 $97.00
+02/03/2026  Vaccine influenza quadrivalent                        $128.00

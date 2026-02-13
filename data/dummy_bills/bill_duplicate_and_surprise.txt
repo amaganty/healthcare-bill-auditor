@@ -1,0 +1,19 @@
+01/12/2026  99285  Emergency department visit high severity       $1450.00
+01/12/2026  99285  Emergency department visit high severity       $1450.00
+01/12/2026  Room charge ER trauma bay                               $620.00
+01/12/2026  Room charge ER trauma bay                               $620.00
+01/12/2026  Out-of-network surcharge                                $380.00
+01/12/2026  Out-of-network surcharge                                $380.00
+01/12/2026  93000  Electrocardiogram routine                        $180.00
+01/12/2026  93000  Electrocardiogram routine                        $180.00
+01/12/2026  71045  Chest x-ray single view                          $245.00
+01/12/2026  80053  Comprehensive metabolic panel                    $125.00
+01/12/2026  IV insertion charge                                     $210.00
+01/12/2026  IV fluids normal saline                                 $95.00
+01/12/2026  Medication ondansetron injection                        $165.00
+01/12/2026  Medication ceftriaxone injection                        $320.00
+01/12/2026  Medication ketorolac injection                          $145.00
+01/12/2026  Respiratory monitoring                                  $130.00
+01/12/2026  Facility fee                                             $575.00
+01/12/2026  Supplies                                                 $92.00
+01/12/2026  Supplies                                                 $92.00

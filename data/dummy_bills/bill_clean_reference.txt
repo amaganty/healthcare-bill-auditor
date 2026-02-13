@@ -1,0 +1,7 @@
+03/08/2026  93000  Electrocardiogram routine                     $120.00
+03/08/2026  80053  Comprehensive metabolic panel                  $70.00
+03/08/2026  81001  Urinalysis automated                           $30.00
+03/08/2026  36415  Routine venipuncture                           $18.00
+03/08/2026  85025  Complete blood count                           $45.00
+03/08/2026  80061  Lipid panel                                    $42.00
+03/08/2026  99213  Office visit established patient              $165.00

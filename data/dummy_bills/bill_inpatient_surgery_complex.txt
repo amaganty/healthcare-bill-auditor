@@ -1,0 +1,20 @@
+04/18/2026  Room charge inpatient private room day 1             $1850.00
+04/19/2026  Room charge inpatient private room day 2             $1850.00
+04/19/2026  Room charge inpatient private room day 2             $1850.00
+04/18/2026  Operating room base time                             $4200.00
+04/18/2026  Operating room additional time                       $1550.00
+04/18/2026  47562  Laparoscopic cholecystectomy                  $3900.00
+04/18/2026  47562  Laparoscopic cholecystectomy                  $3900.00
+04/18/2026  Anesthesia general                                   $2100.00
+04/18/2026  Recovery room PACU                                   $880.00
+04/18/2026  Medication propofol                                  $460.00
+04/18/2026  Medication cefazolin                                 $225.00
+04/18/2026  Medication hydromorphone                             $320.00
+04/18/2026  Medication ondansetron                               $160.00
+04/18/2026  Pathology specimen review                            $540.00
+04/18/2026  Blood chemistry panel                                $190.00
+04/18/2026  Supplies surgical kit                                $775.00
+04/18/2026  Supplies surgical kit                                $775.00
+04/18/2026  Facility fee                                         $1250.00
+04/18/2026  Out-of-network surcharge                              $640.00
+

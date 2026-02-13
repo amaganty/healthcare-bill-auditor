@@ -1,0 +1,20 @@
+05/07/2026  Room charge labor and delivery suite                 $2650.00
+05/07/2026  Room charge labor and delivery suite                 $2650.00
+05/07/2026  Room charge postpartum room day 1                    $1950.00
+05/08/2026  Room charge postpartum room day 2                    $1950.00
+05/07/2026  59400  Obstetric care and vaginal delivery           $4800.00
+05/07/2026  59400  Obstetric care and vaginal delivery           $4800.00
+05/07/2026  Epidural anesthesia                                   $1550.00
+05/07/2026  Fetal monitoring continuous                           $760.00
+05/07/2026  Neonatal care routine                                 $925.00
+05/07/2026  Medication oxytocin infusion                          $210.00
+05/07/2026  Medication bupivacaine epidural                       $290.00
+05/07/2026  Medication acetaminophen                              $55.00
+05/07/2026  85025  Complete blood count                            $72.00
+05/07/2026  81001  Urinalysis automated                            $34.00
+05/07/2026  36415  Routine venipuncture                            $28.00
+05/07/2026  Supplies maternity kit                                $240.00
+05/07/2026  Supplies maternity kit                                $240.00
+05/07/2026  Facility fee                                           $980.00
+05/07/2026  Out-of-network surcharge                               $430.00
+

@@ -1,0 +1,12 @@
+mcp==1.26.0
+pydantic==2.12.5
+jsonschema==4.26.0
+langgraph==1.0.8
+pytest==9.0.2
+fastapi==0.129.0
+uvicorn==0.40.0
+reportlab==4.4.10
+openpyxl==3.1.5
+pypdf==6.7.0
+python-docx==1.2.0
+xlrd==2.0.2

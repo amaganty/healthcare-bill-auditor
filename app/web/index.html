@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Healthcare Bill Auditor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="bg-aurora"></div>
+    <main class="layout">
+      <div class="topbar">
+        <div class="brand-wrap">
+          <div id="processOrb" class="process-orb">
+            <span class="ball ball-a"></span>
+            <span class="ball ball-b"></span>
+            <span class="spark"></span>
+          </div>
+          <p class="brand">HB Auditor Pro</p>
+        </div>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">Dark Mode</button>
+      </div>
+      <header class="hero">
+        <p class="eyebrow">Healthcare Bill Auditor</p>
+        <h1>Drop a Hospital Bill, Get Immediate Audit Intelligence</h1>
+        <p class="sub">
+          Drag a text bill file into the center zone. The app streams analysis progress, reasoning traces, and
+          structured legal dispute output in real time.
+        </p>
+      </header>
+
+      <section class="panel upload-panel">
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Drop bill here">
+          <div class="orb"></div>
+          <p class="drop-title">Drop Bill File Here</p>
+          <p class="drop-sub">or click to select a `.txt` bill</p>
+          <input id="fileInput" type="file" accept=".txt,.pdf,.doc,.docx,.xlsx,.xls,.csv,text/plain,application/pdf" hidden />
+        </div>
+        <div class="dummy-row">
+          <span>Dummy bills:</span>
+          <div id="dummyButtons" class="dummy-buttons"></div>
+        </div>
+      </section>
+
+      <section class="panel status-panel">
+        <h2>Live Analyzer Feed</h2>
+        <div class="progress-wrap">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+        <ul id="timeline" class="timeline"></ul>
+      </section>
+
+      <section class="results-grid">
+        <article class="panel card metric-card">
+          <h3>Potential Savings</h3>
+          <p id="totalSavings" class="money">$0.00</p>
+          <ul id="savingsBreakdown" class="pretty-list"></ul>
+        </article>
+        <article class="panel card">
+          <h3>Duplicate Charge Findings</h3>
+          <ul id="duplicatesList" class="pretty-list"></ul>
+        </article>
+        <article class="panel card">
+          <h3>Compliance Review Flags</h3>
+          <ul id="complianceList" class="pretty-list"></ul>
+        </article>
+        <article class="panel card">
+          <h3>Potential Legal Issues</h3>
+          <ul id="legalList" class="pretty-list"></ul>
+        </article>
+        <article class="panel card letter-card">
+          <h3>Dispute Letter Draft</h3>
+          <pre id="letter" class="output"></pre>
+        </article>
+      </section>
+
+      <section class="panel report-panel">
+        <h2>Professional Report Package</h2>
+        <p class="report-sub">
+          Bundle savings, duplicate findings, compliance flags, legal issues, and the dispute letter into a polished
+          report for records and escalation.
+        </p>
+        <div class="report-actions">
+          <button id="exportPdfBtn" class="action-btn" type="button" disabled>Export Report as PDF</button>
+          <p id="exportStatus" class="export-status">Run an analysis to enable export.</p>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
